@@ -1,0 +1,46 @@
+# Phishing Email Header Analysis
+
+This repository contains a technical analysis of phishing emails using the Google Admin Toolbox Message Header Analyzer.
+
+## Project Objective
+
+The goal of this project is to analyze suspicious email headers to identify phishing attempts and understand how attackers spoof legitimate domains.
+
+The analysis focuses on:
+
+- SPF (Sender Policy Framework)
+- DKIM (DomainKeys Identified Mail)
+- DMARC (Domain-based Message Authentication)
+- Sender domain legitimacy
+- Mail routing infrastructure
+
+## Tools Used
+
+- Google Admin Toolbox Message Header Analyzer
+- Email header forensic analysis
+- Manual phishing detection techniques
+
+## Samples Analyzed
+
+1. Microsoft Account Unusual Sign-in Activity
+2. IRPF Tax Refund Scam
+3. Solar Panel Advertisement Spam
+4. Microsoft Phishing Variant
+5. Bradesco Livelo Reward Expiry Scam
+
+## Key Findings
+
+- Several emails failed SPF, DKIM, and DMARC authentication.
+- Some phishing emails used legitimate mail services such as Gmail.
+- Financial institution impersonation emails pose the highest risk.
+
+## Prevention Measures
+
+- Implement SPF, DKIM, and DMARC policies.
+- Enable multi-factor authentication (MFA).
+- Train users to identify phishing emails.
+- Verify sender domains before clicking links.
+
+## Educational Purpose
+
+This project demonstrates how email header analysis can help identify phishing attacks and improve cybersecurity awareness.
